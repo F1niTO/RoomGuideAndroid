@@ -1,7 +1,8 @@
 package com.example.roomguideandroid
 
 sealed interface ContactEvent {
-    object saveContact: ContactEvent
+    object SaveContact: ContactEvent
+    object DismissContact: ContactEvent
 
     data class SetFirstName(val firstName: String): ContactEvent
     data class SetLastName(val lastname: String): ContactEvent
