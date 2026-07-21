@@ -1,4 +1,7 @@
-package com.example.roomguideandroid
+package com.example.roomguideandroid.ui.contact
+
+import com.example.roomguideandroid.ui.contact.SortType
+import com.example.roomguideandroid.database.Contact
 
 data class ContactState(
     val contacts: List<Contact> = emptyList(),

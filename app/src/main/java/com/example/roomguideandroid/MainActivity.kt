@@ -10,7 +10,10 @@ import androidx.compose.runtime.getValue
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.room.Room
+import com.example.roomguideandroid.database.ContactDatabase
+import com.example.roomguideandroid.ui.contact.ContactScreen
 import com.example.roomguideandroid.ui.theme.RoomGuideAndroidTheme
+import com.example.roomguideandroid.ui.contact.ContactViewModel
 
 class MainActivity : ComponentActivity() {
 

@@ -1,4 +1,4 @@
-package com.example.roomguideandroid
+package com.example.roomguideandroid.database
 
 import androidx.room.Database
 import androidx.room.RoomDatabase
