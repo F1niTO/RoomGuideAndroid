@@ -1,4 +1,4 @@
-package com.example.roomguideandroid
+package com.example.roomguideandroid.database
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

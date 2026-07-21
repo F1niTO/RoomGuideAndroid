@@ -1,4 +1,7 @@
-package com.example.roomguideandroid
+package com.example.roomguideandroid.ui.contact
+
+import com.example.roomguideandroid.ui.contact.SortType
+import com.example.roomguideandroid.database.Contact
 
 sealed interface ContactEvent {
     object SaveContact: ContactEvent

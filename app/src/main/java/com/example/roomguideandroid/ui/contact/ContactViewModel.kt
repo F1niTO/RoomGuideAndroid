@@ -1,7 +1,9 @@
-package com.example.roomguideandroid
+package com.example.roomguideandroid.ui.contact
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.roomguideandroid.database.Contact
+import com.example.roomguideandroid.database.ContactDao
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -26,7 +28,7 @@ class ContactViewModel(
                 SortType.PHONE_NUMBER -> dao.getContactsOrderedByPhoneNumber()
             }
         }
-        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(), emptyList())
+        .stateIn(viewModelScope, SharingStarted.Companion.WhileSubscribed(), emptyList())
     private val _state = MutableStateFlow(ContactState())
 
     val state = combine(_state, _sortType, _contacts) { state, sortType, contacts ->
@@ -34,7 +36,7 @@ class ContactViewModel(
             contacts = contacts,
             sortType = sortType
         )
-    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), ContactState())
+    }.stateIn(viewModelScope, SharingStarted.Companion.WhileSubscribed(5000), ContactState())
 
     fun onEvent(event: ContactEvent) {
         when (event) {

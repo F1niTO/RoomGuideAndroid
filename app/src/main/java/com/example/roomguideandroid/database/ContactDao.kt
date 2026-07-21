@@ -1,4 +1,4 @@
-package com.example.roomguideandroid
+package com.example.roomguideandroid.database
 
 import androidx.room.Dao
 import androidx.room.Delete

@@ -1,4 +1,4 @@
-package com.example.roomguideandroid
+package com.example.roomguideandroid.ui.contact
 
 enum class SortType {
     FIRST_NAME,
